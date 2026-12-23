@@ -1,6 +1,6 @@
-:HL["/football/_next/static/chunks/1rucldqlgp4rr.css","style"]
+:HL["/football/_next/static/chunks/2li32z6v5pks2.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"staff","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(jeu)","h":96,"c":"$Q2"}]]
-0:{"b":"GEpjc4JkdnyM0KaC-dPFY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QZWXQxbrXtkUNTVPfxjkM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
