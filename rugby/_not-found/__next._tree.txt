@@ -1,4 +1,4 @@
-:HL["/rugby/_next/static/chunks/3ydwlo8yl0zpt.css","style"]
+:HL["/rugby/_next/static/chunks/1o1ur12gglxdb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"L1HwXzqtGkY4L0ctyPj96","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"DE89Prpw04C6lqTickW0C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
