@@ -1,0 +1,6 @@
+:HL["/rugby/_next/static/chunks/3ydwlo8yl0zpt.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"finances","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(jeu)","h":96,"c":"$Q2"}]]
+0:{"b":"L1HwXzqtGkY4L0ctyPj96","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
