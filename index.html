@@ -23,6 +23,8 @@ h1, h2 { font-weight: 800; font-stretch: 118%; line-height: 1; }
 header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.6rem 2rem; padding: clamp(1.4rem, 3vw, 2.2rem) clamp(1.1rem, 2.6vw, 2.4rem); }
 h1 { font-size: clamp(1.75rem, 3.6vw, 2.7rem); letter-spacing: -0.025em; text-wrap: balance; }
 header p { color: #c3c8c4; }
+.app { padding: 0.8rem clamp(1.1rem, 2.6vw, 2.4rem); background: #f3f1ec; color: #0d1110; font-weight: 600; }
+.app[hidden] { display: none; }
 main { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); }
 .sport { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 27rem; overflow: hidden; padding: clamp(1.1rem, 2.6vw, 2.4rem); background: var(--fond); color: #fff; text-decoration: none; transition: background-color 0.2s; }
 .sport svg { position: absolute; top: 0; left: 0; width: 100%; height: calc(100% - 15rem); fill: none; stroke: #fff; stroke-width: 5; opacity: 0.4; transition: opacity 0.2s; }
@@ -50,6 +52,8 @@ footer { display: grid; gap: 0.2rem; padding: 1.1rem clamp(1.1rem, 2.6vw, 2.4rem
   <h1>Ultimate Sport Manager</h1>
   <p>Choisissez votre sport. Trois jeux de gestion solo et gratuits, sans compte.</p>
 </header>
+<p class="app" hidden>Vous êtes dans le navigateur d’une application. Pour garder votre partie, ouvrez cette page dans Safari ou Chrome : menu ⋯, puis « Ouvrir dans le navigateur ».</p>
+<script>if (/Instagram|FBA[NV]|musical_ly|BytedanceWebview|trill|Twitter|Snapchat/i.test(navigator.userAgent)) document.querySelector('.app').hidden = false;</script>
 <main>
   <a class="sport foot" href="football/">
     <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-400 200H800"/><circle cx="200" cy="200" r="124"/><circle cx="200" cy="200" r="7" fill="#fff"/></svg>
